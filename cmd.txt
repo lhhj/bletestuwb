@@ -1,0 +1,24 @@
+# Common CLI commands extracted from firmware strings
+SAMPLE_COMMANDS = [
+    "Update",
+    "set adv period failed:%d",
+    "set ble tx power failed:%d",
+    "set interval succue",
+    "set power status is off",
+    "set power status is on",
+    "set tx power failed:%d",
+    "set tx power level :%d",
+    "set uwb -10dbm send",
+    "set uwb -15dbm send",
+    "set uwb -20dbm send",
+    "set uwb -25dbm send",
+    "set uwb -30dbm send",
+    "set uwb -5dbm send",
+    "set uwb 0dbm send",
+    "set uwb tx power failed:%d",
+    "start ble adv",
+    "start wreite pending para",
+    "stop ble adv",
+    "update adv interval :%02x",
+]
+python ble_cli_client.py --name "MyTag" --cmd "set uwb -15dbm send"
